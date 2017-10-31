@@ -12,4 +12,4 @@
 
 [Proposta de Integração](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/Proposta%20de%20Integra%C3%A7%C3%A3o.pdf)
 
-[Diagrama de Classes](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/diagramclass.png)
+[Diagrama de Classes](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/diagramclass.jpg)
