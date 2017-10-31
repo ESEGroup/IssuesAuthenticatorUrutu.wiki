@@ -1,4 +1,4 @@
-# Artefatos e Documentos 
+# Artefatos
 
 [Casos de Uso](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/Casos%20de%20Uso.pdf)
 
