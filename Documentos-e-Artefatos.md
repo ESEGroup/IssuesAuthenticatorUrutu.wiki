@@ -15,3 +15,7 @@
 [Diagrama de Casos de Uso](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/diagramaDeCasosdeUso.png)
 
 [Diagrama de Classes](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/diagramaDeClasses.jpg)
+
+[Manual de Instalação](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/Manual%20de%20Instala%C3%A7%C3%A3o.pdf)
+
+[Manual do Usuário](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/Manual%20do%20Usu%C3%A1rio.pdf)
