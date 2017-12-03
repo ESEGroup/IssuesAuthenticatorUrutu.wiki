@@ -23,3 +23,7 @@ Abaixo encontram-se os artefatos do Issues Authenticator produzidos pela equipe.
 [Manual do Usuário](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/Manual%20do%20Usu%C3%A1rio.pdf)
 
 [Plano de Teste](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/Plano%20de%20Teste.pdf)
+
+[Casos de Teste](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/Casos%20de%20Teste.pdf)
+
+[Histórico de Revisões](https://github.com/ESEGroup/IssuesAuthenticatorUrutu/blob/master/Artifacts/Hist%C3%B3rico%20de%20Revis%C3%B5es.pdf)
